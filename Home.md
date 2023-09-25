@@ -6,4 +6,8 @@ https://gist.github.com/gilbertalgordo
 
 [![Microsoft C++ Code Analysis](https://github.com/gilbertalgordo/ExoPlayer/actions/workflows/msvc.yml/badge.svg)](https://github.com/gilbertalgordo/ExoPlayer/actions/workflows/msvc.yml)
 
+[![pages-build-deployment](https://github.com/gilbertalgordo/ExoPlayer/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/gilbertalgordo/ExoPlayer/actions/workflows/pages/pages-build-deployment)
+
+
+
 
